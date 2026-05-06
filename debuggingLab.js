@@ -16,8 +16,8 @@
 // greetUser("Alice");
 // console.log("Division result: " + divideNumbers(10, 0));
 
-Corrected Task 1 Code Snippet:
-Faulty Code Snippet: Debug and fix the errors
+//Corrected Task 1 Code Snippet:
+//Faulty Code Snippet: Debug and fix the errors
 function greetUser(name) {
     console.log("Hello, " + name); // Error: 'Name' should be 'name'
 }
